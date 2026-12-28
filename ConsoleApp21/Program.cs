@@ -284,6 +284,236 @@
 
         #endregion
 
+        #region Interface Segrigation
+        //interface ICloudProvide
+        //{
+        //    void StoreFile(string name);
+        //    void GetFile(string name);
+        //    void CreteServer(string region);
+        //    void ListServer(string region);
+        //    void GetCDNAddress();
+        //}
 
+
+
+        //class Amazon : ICloudProvide
+        //{
+        //    public void StoreFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void GetFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void CreteServer(string region)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void ListServer(string region)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void GetCDNAddress()
+        //    {
+        //        // do smth
+        //    }
+        //}
+
+
+
+
+        //class Dropbox : ICloudProvide
+        //{
+        //    public void StoreFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void GetFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void CreteServer(string region)
+        //    {
+        //        throw new NotImplementedException();
+        //    }
+
+        //    public void ListServer(string region)
+        //    {
+        //        throw new NotImplementedException();
+        //    }
+
+        //    public void GetCDNAddress()
+        //    {
+        //        throw new NotImplementedException();
+        //    }
+        //}
+        //interface ICloudHostingProvide
+        //{
+        //    void CreteServer(string region);
+        //    void ListServer(string region);
+        //}
+
+        //interface ICDNProvide
+        //{
+        //    void GetCDNAddress();
+        //}
+
+        //interface ICloudStorageProvide
+        //{
+        //    void StoreFile(string name);
+        //    void GetFile(string name);
+        //}
+
+
+
+
+
+        //class Amazon : ICDNProvide, ICloudStorageProvide, ICloudHostingProvide
+        //{
+        //    public void StoreFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void GetFile(string name)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void CreteServer(string region)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void ListServer(string region)
+        //    {
+        //        // do smth
+        //    }
+
+        //    public void GetCDNAddress()
+        //    {
+        //        // do smth
+        //    }
+        //}
+
+
+        //class Dropbox : ICloudStorageProvide
+        //{
+        //    public void StoreFile(string name)
+        //    {
+        //        // do smth
+        //    }
+        //    public void GetFile(string name)
+        //    {
+        //        // do smth
+        //    }
+        //}
+        #endregion
+
+        #region Dependecy Inversion
+        //class MySQLDatabase
+        //{
+        //    public void Insert()
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Update()
+        //    {
+        //        // do smth...
+        //    }
+        //    public void Delete()
+        //    {
+        //        // do smth...
+        //    }
+        //}
+
+
+
+
+        //class BudgetReport
+        //{
+        //    public MySQLDatabase database { get; set; }
+
+        //    public void Open(DateOnly date)
+        //    {
+        //        // do smth...
+        //    }
+        //    public void Save()
+        //    {
+        //        // do smth...
+        //    }
+        //}
+        //interface IDatabase
+        //{
+        //    void Insert();
+        //    void Update();
+        //    void Delete();
+        //}
+
+
+
+        //class MySQL : IDatabase
+        //{
+        //    public void Insert()
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Update()
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Delete()
+        //    {
+        //        // do smth...
+        //    }
+        //}
+
+        //class MongoDB : IDatabase
+        //{
+        //    public void Insert()
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Update()
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Delete()
+        //    {
+        //        // do smth...
+        //    }
+        //}
+
+
+
+
+        //class BudgetReport
+        //{
+        //    private IDatabase database;
+
+        //    public void Open(DateOnly date)
+        //    {
+        //        // do smth...
+        //    }
+
+        //    public void Save()
+        //    {
+        //        // do smth...
+        //    }
+        //}
+
+        #endregion
     }
 }
